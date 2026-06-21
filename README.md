@@ -12,6 +12,9 @@ The potentiometer position determines the LED color:
 
 The selected color and potentiometer value can also be monitored through the Virtual Terminal.
 <hr>
+<p align="center">
+  <img src="Screenshot%202026-06-21%20at%2015.56.39.png" width="700">
+</p>
 
 <hr>
 ✨ Features
@@ -83,3 +86,8 @@ Pin Configuration
 
 * Arduino IDE
 * Proteus 8 Professional
+<hr>
+Developed By
+<div align="center">
+<h1 style="color:#0A66C2;">Pritam Kumar Gupta</h1>  
+</div>
